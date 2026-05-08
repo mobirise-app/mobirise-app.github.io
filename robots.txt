@@ -1,0 +1,13 @@
+# robots.txt for https://mobirise-app.github.io
+# Allow all crawlers. Generated for Mobirise for Windows landing.
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://mobirise-app.github.io/sitemap.xml
+
+# Non-standard but commonly used by some crawlers
+Host: mobirise-app.github.io
+
+# Last-Modified: 2026-05-07T23:41:05Z

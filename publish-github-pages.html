@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Publish Your Mobirise Site to GitHub Pages (Windows Guide)</title>
+  <meta name="description" content="Step-by-step guide to publish your Mobirise website to GitHub Pages from Windows. Export, upload, enable Pages, and go live on a free HTTPS URL. Troubleshooting and SEO tips included." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://mobirise-app.github.io/publish-github-pages.html" />
+  <meta name="last-modified" content="" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://mobirise-app.github.io/publish-github-pages.html" />
+  <meta property="og:title" content="Publish Your Mobirise Site to GitHub Pages (Windows Guide)" />
+  <meta property="og:description" content="Export your Mobirise site and publish it to GitHub Pages for free hosting. Windows-focused, no coding required." />
+  <meta property="og:image" content="/og-image.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Publish Your Mobirise Site to GitHub Pages (Windows Guide)" />
+  <meta name="twitter:description" content="Free, fast hosting for Mobirise sites via GitHub Pages. Windows quick steps and tips." />
+  <meta name="twitter:image" content="/og-image.png" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#ff6a00" />
+
+  <style>
+    :root{
+      --bg:#ffffff; --bg-subtle:#f6f7fb; --text:#1f1f1f; --muted:#555; --border:#e5e7ef;
+      --primary:#ff6a00; --primary-600:#e85e00; --primary-700:#c84f00; --focus:#0a84ff; --ok:#0fa958; --warn:#b44c00;
+      --shadow:0 6px 18px rgba(0,0,0,.08); --radius:14px; --radius-sm:10px; --radius-lg:22px; --container:clamp(960px, 90vw, 1200px);
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";}
+    a{color:var(--primary);text-decoration:underline;} a:hover{color:var(--primary-600);} img{max-width:100%;height:auto;}
+    .container{width:min(var(--container),100%);margin-inline:auto;padding-inline:clamp(16px,2.5vw,28px);}    
+    header{position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--border);z-index:1000;}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;}
+    .brand .logo{width:28px;height:28px;display:inline-grid;place-items:center;background:var(--primary);color:#fff;border-radius:8px;box-shadow:var(--shadow);} 
+    .brand strong{font-weight:700;letter-spacing:.2px;}
+    .nav{display:flex;align-items:center;gap:18px;}
+    .nav a{color:inherit;text-decoration:none;padding:8px 10px;border-radius:8px;}
+    .nav a:focus,.menu-toggle:focus,.btn:focus,.link-btn:focus{outline:3px solid var(--focus);outline-offset:2px;border-radius:10px;}
+    .nav a:hover{background:var(--bg-subtle);} 
+    .menu-toggle{display:none;background:none;border:1px solid var(--border);padding:8px 10px;border-radius:10px;}
+
+    .btn{display:inline-flex;align-items:center;gap:10px;border:none;background:var(--primary);color:#fff;padding:14px 18px;border-radius:12px;cursor:pointer;text-decoration:none;font-weight:700;box-shadow:var(--shadow);} 
+    .btn:hover{background:var(--primary-600);}    
+    .btn.secondary{background:#101010;color:#fff;} .btn.secondary:hover{background:#000;}
+    .btn.ghost{background:transparent;border:1px solid var(--border);color:var(--text);}    
+
+    .hero{padding:clamp(36px, 6vw, 72px) 0;background:linear-gradient(180deg, #fff 0%, #fff 70%, var(--bg-subtle) 100%);}    
+    h1{font-size:clamp(28px, 3.2vw, 46px);line-height:1.12;margin:10px 0 12px;}
+    .lead{font-size:clamp(16px,1.4vw,18px);color:#333;max-width:64ch;}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px, 4vw, 48px);align-items:center;}
+    .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:#fff;border:1px solid var(--border);} 
+
+    .how{padding:clamp(24px,5vw,56px) 0;}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px;}
+    .step{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);} 
+    .step h3{margin:8px 0 6px;font-size:18px;}
+    .step p{margin:6px 0 0;color:#444;}
+
+    .callouts{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px;}
+    .callout{background:#fff;border:1px solid var(--border);border-left:4px solid var(--warn);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);}    
+    .callout.ok{border-left-color:var(--ok);} 
+
+    .faq{padding:clamp(24px,5vw,56px) 0;background:var(--bg-subtle);}  
+    details{background:#fff;border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px 16px;box-shadow:var(--shadow);} 
+    details+details{margin-top:12px;}
+    summary{cursor:pointer;font-weight:700;display:flex;align-items:center;gap:10px;}
+
+    footer{padding:28px 0;border-top:1px solid var(--border);}    
+    .footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;}
+    .subtle{color:var(--muted);font-size:14px;}
+
+    .cookie{position:fixed;inset:auto clamp(12px,2vw,24px) clamp(12px,2vw,24px) clamp(12px,2vw,24px);background:#101010;color:#fff;border-radius:16px;box-shadow:var(--shadow);border:1px solid #222;z-index:2000;display:none;max-width:720px;}
+    .cookie-inner{padding:16px;display:flex;gap:14px;align-items:flex-start;}
+    .cookie-actions{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap;}
+
+    .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+    @media (max-width: 1080px){ .hero-grid{grid-template-columns:1fr;} }
+    @media (max-width: 980px){
+      .steps{grid-template-columns:1fr;} 
+      .callouts{grid-template-columns:1fr;} 
+      .footer-grid{grid-template-columns:1fr;} 
+      .nav{display:none;position:absolute;top:56px;right:12px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:8px;box-shadow:var(--shadow);flex-direction:column;min-width:240px;}
+      .menu-toggle{display:inline-flex;}
+      .nav.open{display:flex;}
+    }
+  </style>
+
+  <!-- JSON-LD Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://mobirise-app.github.io/#website",
+        "url": "https://mobirise-app.github.io/",
+        "name": "Mobirise for Windows — Unofficial Download & Guides",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://mobirise-app.github.io/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://mobirise-app.github.io/publish-github-pages.html#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mobirise-app.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Publish to GitHub Pages", "item": "https://mobirise-app.github.io/publish-github-pages.html" }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://mobirise-app.github.io/publish-github-pages.html#webpage",
+        "url": "https://mobirise-app.github.io/publish-github-pages.html",
+        "name": "Publish Your Mobirise Site to GitHub Pages (Windows Guide)",
+        "isPartOf": { "@id": "https://mobirise-app.github.io/#website" },
+        "breadcrumb": { "@id": "https://mobirise-app.github.io/publish-github-pages.html#breadcrumb" },
+        "dateModified": ""
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Mobirise for Windows",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "softwareVersion": "latest",
+        "downloadUrl": "https://download.mobirise.com/MobiriseSetup.exe",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://mobirise-app.github.io/publish-github-pages.html",
+          "category": "Download"
+        },
+        "potentialAction": {
+          "@type": "DownloadAction",
+          "target": "https://download.mobirise.com/MobiriseSetup.exe"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "mobirise-app.github.io",
+          "url": "https://mobirise-app.github.io/"
+        },
+        "screenshot": "https://mobirise-app.github.io/og-image.png"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://mobirise-app.github.io/publish-github-pages.html#faq",
+        "mainEntity": [
+          {"@type":"Question","name":"Is GitHub Pages free?","acceptedAnswer":{"@type":"Answer","text":"Yes. GitHub Pages provides free static hosting with HTTPS for public repositories."}},
+          {"@type":"Question","name":"Do I need to know Git?","acceptedAnswer":{"@type":"Answer","text":"No. You can upload exported files via the web interface. Git is optional."}},
+          {"@type":"Question","name":"What branch should I use?","acceptedAnswer":{"@type":"Answer","text":"For user/organization sites, use the main branch served at https://username.github.io/. For project sites, enable Pages on the /docs folder or gh-pages branch."}},
+          {"@type":"Question","name":"How do I connect a custom domain?","acceptedAnswer":{"@type":"Answer","text":"Add your domain in the Pages settings and create the required DNS records. Include a CNAME file with your domain in the published folder."}},
+          {"@type":"Question","name":"How long does deployment take?","acceptedAnswer":{"@type":"Answer","text":"Usually 30–120 seconds after saving the GitHub Pages settings or pushing changes."}}
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "Publish a Mobirise site to GitHub Pages (Windows)",
+        "totalTime": "PT10M",
+        "step": [
+          {"@type":"HowToStep","name":"Export from Mobirise","text":"In Mobirise, open your project and export it to a local folder on your PC."},
+          {"@type":"HowToStep","name":"Create a GitHub repository","text":"Sign in to GitHub, create a new repository, and keep it public for free Pages hosting."},
+          {"@type":"HowToStep","name":"Upload your site files","text":"Upload the exported HTML/CSS/JS and assets to your repository (root or docs folder)."},
+          {"@type":"HowToStep","name":"Enable GitHub Pages","text":"Open Settings → Pages, choose the branch/folder (e.g., main /docs) and save."},
+          {"@type":"HowToStep","name":"Open your live URL","text":"GitHub builds your site and serves it at the shown URL over HTTPS."}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="sr-only">Skip to content</a>
+
+  <!-- SVG Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="icon-download" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a1 1 0 0 1 1 1v8.586l2.293-2.293a1 1 0 1 1 1.414 1.414l-4.007 4.007a1.25 1.25 0 0 1-1.4.244.99.99 0 0 1-.3-.244L6.99 11.707a1 1 0 1 1 1.414-1.414L10.7 12.586V4a1 1 0 0 1 1-1z"/><path d="M4 15a1 1 0 0 1 1 1v2h14v-2a1 1 0 1 1 2 0v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1z"/></symbol>
+    <symbol id="icon-windows" viewBox="0 0 24 24" fill="currentColor"><path d="M2 4.5 10.5 3v8.5H2V4.5zm0 15 8.5 1.5V12H2v7.5zM12.5 3 22 1.5V11h-9.5V3zm0 10H22v9.5L12.5 21V13z"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.22.7-3.9-1.38-3.9-1.38a3.07 3.07 0 0 0-1.29-1.7c-1.05-.72.08-.71.08-.71a2.43 2.43 0 0 1 1.78 1.2 2.46 2.46 0 0 0 3.37 1 2.45 2.45 0 0 1 .73-1.54c-2.57-.29-5.27-1.29-5.27-5.73A4.5 4.5 0 0 1 6.3 6.55a4.18 4.18 0 0 1 .11-3.08s.97-.31 3.18 1.19a10.95 10.95 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.43 1 .35 2.1.1 3.08a4.5 4.5 0 0 1 1.2 3.14c0 4.45-2.71 5.43-5.29 5.72a2.76 2.76 0 0 1 .79 2.14v3.18c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .5z"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="currentColor"><path d="M9.3 16.3 4.7 11.7l1.4-1.4 3.2 3.2 8-8 1.4 1.4z"/></symbol>
+    <symbol id="icon-info" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 .001 20.001A10 10 0 0 0 12 2zm0 3a1.25 1.25 0 1 1 0 2.5A1.25 1.25 0 0 1 12 5zm1 12h-2v-6h2v6z"/></symbol>
+    <symbol id="icon-alert" viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></symbol>
+    <symbol id="icon-link" viewBox="0 0 24 24" fill="currentColor"><path d="M3.9 12a5 5 0 0 1 5-5H12v2H8.9a3 3 0 1 0 0 6H12v2H8.9a5 5 0 0 1-5-5zm6.1 1h4V11h-4v2zm6.1-6H12V5h4.1a5 5 0 1 1 0 10H12v-2h4.1a3 3 0 1 0 0-6z"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="currentColor"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></symbol>
+  </svg>
+
+  <header>
+    <div class="container topbar" role="navigation" aria-label="Main">
+      <a class="brand" href="/">
+        <span class="logo" aria-hidden="true">M</span>
+        <strong>Mobirise for Windows</strong>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><svg width="20" height="20" aria-hidden="true"><use href="#icon-menu"></use></svg></button>
+      <nav class="nav" id="site-nav">
+        <a href="/download.html">Download</a>
+        <a href="/install.html">Install</a>
+        <a href="/publish-github-pages.html" aria-current="page">Publish</a>
+        <a href="/templates.html">Templates</a>
+        <a href="/seo-guide.html">SEO</a>
+        <a href="/comparison-windows.html">Comparison</a>
+        <a href="/troubleshooting.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill" style="margin-bottom:8px"><svg width="16" height="16" aria-hidden="true"><use href="#icon-github"></use></svg> GitHub Pages</div>
+          <h1>Publish your Mobirise site to GitHub Pages</h1>
+          <p class="lead">Free, fast hosting with HTTPS. Export your Mobirise project on Windows, upload to GitHub, enable Pages — you’re live in minutes.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
+            <a class="btn" data-download data-file="MobiriseSetup.exe" href="https://download.mobirise.com/MobiriseSetup.exe" rel="noopener" title="Download Mobirise for Windows">
+              <svg width="18" height="18" aria-hidden="true"><use href="#icon-download"></use></svg>
+              Download for Windows
+            </a>
+            <a class="btn ghost" href="/install.html" title="Installation guide">Install guide</a>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;margin-top:10px;color:#444">
+            <svg width="16" height="16" aria-hidden="true"><use href="#icon-link"></use></svg>
+            <small>Live URLs look like: https://username.github.io/ or https://username.github.io/repo/</small>
+          </div>
+        </div>
+        <div>
+          <div class="step" style="border-radius:var(--radius-lg)">
+            <h3>Why GitHub Pages?</h3>
+            <p>Free hosting, automatic HTTPS, global CDN, and simple updates by uploading files or pushing changes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how">
+      <div class="container">
+        <h2>Step‑by‑step publishing</h2>
+        <div class="steps">
+          <div class="step">
+            <h3>1) Export from Mobirise</h3>
+            <p>Open your project in Mobirise → Export to a local folder (HTML/CSS/JS and assets).</p>
+          </div>
+          <div class="step">
+            <h3>2) Create a repository</h3>
+            <p>Sign in at GitHub and create a public repository. Name matters if you plan a user site (username.github.io).</p>
+          </div>
+          <div class="step">
+            <h3>3) Upload files</h3>
+            <p>Upload the exported files to your repository. For project sites, you can place them in a <em>docs</em> folder.</p>
+          </div>
+          <div class="step">
+            <h3>4) Enable Pages</h3>
+            <p>Open Settings → Pages. Select the branch and folder to serve (e.g., <em>main</em> / <em>docs</em>) and save.</p>
+          </div>
+          <div class="step">
+            <h3>5) Open your URL</h3>
+            <p>Wait 30–120 seconds for the build. Then open your live link with HTTPS.</p>
+          </div>
+          <div class="step">
+            <h3>Optional: Custom domain</h3>
+            <p>Add your domain in Pages settings, create DNS records, and include a CNAME file with your domain in the published folder.</p>
+          </div>
+        </div>
+
+        <div class="callouts" aria-label="Tips and troubleshooting">
+          <div class="callout ok">
+            <p><strong><svg width="16" height="16" aria-hidden="true"><use href="#icon-check"></use></svg> User vs project sites</strong></p>
+            <p class="subtle">User/Org site: name the repo <em>username.github.io</em> and serve from the root. Project site: any repo name; serve from <em>docs</em> or <em>gh-pages</em>.</p>
+          </div>
+          <div class="callout">
+            <p><strong><svg width="16" height="16" aria-hidden="true"><use href="#icon-alert"></use></svg> Not showing up?</strong></p>
+            <p class="subtle">Check that your entry file is <em>index.html</em>, Pages is enabled, and files are in the selected folder. Still stuck? See <a href="/troubleshooting.html">Troubleshooting</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Publishing FAQs</h2>
+        <details>
+          <summary><svg width="16" height="16"><use href="#icon-info"></use></svg> Do I need Git installed on Windows?</summary>
+          <div class="subtle">No. You can upload exported files through the GitHub web UI. Git is optional and useful for version control.</div>
+        </details>
+        <details>
+          <summary>Which folder should I choose?</summary>
+          <div class="subtle">For project sites, choose <em>docs</em> in Pages settings and put your files there. For user sites, serve from the repository root of <em>username.github.io</em>.</div>
+        </details>
+        <details>
+          <summary>How do I update the site later?</summary>
+          <div class="subtle">Re-export your project and replace files in the repo. Pages redeploys automatically.</div>
+        </details>
+        <details>
+          <summary>Can I add a custom domain?</summary>
+          <div class="subtle">Yes. Configure the domain in Pages settings, add DNS records, and include a CNAME file with the domain in the published folder.</div>
+        </details>
+        <details>
+          <summary>How do I improve SEO?</summary>
+          <div class="subtle">Set descriptive titles and descriptions in Mobirise, compress images, and follow our <a href="/seo-guide.html">SEO guide</a> for structured data and performance tips.</div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>Mobirise for Windows</strong>
+        <p class="subtle">Unofficial download and guides for the Mobirise Windows app. Build offline, publish anywhere.</p>
+        <p class="subtle">Direct download: <a data-download data-file="MobiriseSetup.exe" href="https://download.mobirise.com/MobiriseSetup.exe">MobiriseSetup.exe</a></p>
+        <p class="subtle">Last updated: <span id="last-updated">—</span></p>
+      </div>
+      <div>
+        <strong>Pages</strong>
+        <ul class="subtle" style="list-style:none;padding-left:0;line-height:1.9">
+          <li><a href="/">Home</a></li>
+          <li><a href="/download.html">Download</a></li>
+          <li><a href="/install.html">Install</a></li>
+          <li><a href="/publish-github-pages.html" aria-current="page">Publish</a></li>
+          <li><a href="/templates.html">Templates</a></li>
+          <li><a href="/seo-guide.html">SEO</a></li>
+          <li><a href="/comparison-windows.html">Comparison</a></li>
+          <li><a href="/troubleshooting.html">Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Legal</strong>
+        <p class="subtle">This is an independent resource and is not affiliated with Mobirise. All product names, logos, and brands are property of their respective owners.</p>
+        <p class="subtle"><button id="cookie-settings" class="btn ghost" style="padding:8px 12px">Cookie settings</button></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Banner -->
+  <div class="cookie" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
+    <div class="cookie-inner">
+      <div>
+        <strong>We use cookies for analytics</strong>
+        <p class="subtle" style="color:#bbb;margin:6px 0 0">We use Google Analytics to understand site traffic. You can accept or decline. We won’t load analytics without your consent.</p>
+      </div>
+      <div class="cookie-actions">
+        <button class="btn" id="cookie-accept">Accept</button>
+        <button class="btn ghost" id="cookie-decline">Decline</button>
+        <button class="btn secondary" id="cookie-close" aria-label="Close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Analytics queue and consent gating
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    const GA_ID = 'G-MLM39Z66FN';
+    const DOWNLOAD_URL = 'https://download.mobirise.com/MobiriseSetup.exe';
+    const FILE_LABEL = 'MobiriseSetup.exe';
+
+    function injectGA(){
+      if(document.getElementById('ga-script')) return;
+      const s = document.createElement('script');
+      s.id = 'ga-script'; s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', GA_ID, { transport_type: 'beacon', anonymize_ip: true });
+    }
+    function hasConsent(){ return localStorage.getItem('consent.analytics') === 'granted'; }
+    function declined(){ return localStorage.getItem('consent.analytics') === 'denied'; }
+    function showCookieBanner(force){ const b=document.getElementById('cookie-banner'); if(!hasConsent() && !declined() || force){ b.style.display='block'; } }
+    function hideCookieBanner(){ document.getElementById('cookie-banner').style.display='none'; }
+    function acceptCookies(){ localStorage.setItem('consent.analytics','granted'); hideCookieBanner(); injectGA(); }
+    function declineCookies(){ localStorage.setItem('consent.analytics','denied'); hideCookieBanner(); }
+
+    function trackFileDownload(url){
+      try{ gtag('event','file_download',{ event_category:'downloads', event_label: FILE_LABEL, file_url: url }); }catch(e){}
+    }
+    function bindDownloadEvents(){
+      document.querySelectorAll('[data-download]').forEach(a=>{
+        a.addEventListener('click', function(){ trackFileDownload(this.href || DOWNLOAD_URL); });
+      });
+    }
+
+    function formatLastModified(){
+      const meta = document.querySelector('meta[name="last-modified"]');
+      const el = document.getElementById('last-updated');
+      const d = new Date(document.lastModified || Date.now());
+      const text = d.toLocaleString('en-US',{year:'numeric',month:'short',day:'2-digit',hour:'2-digit',minute:'2-digit'});
+      if(meta) meta.setAttribute('content', d.toISOString());
+      // patch JSON-LD dateModified
+      const ld = document.querySelector('script[type="application/ld+json"]');
+      try{ if(ld){ const json = JSON.parse(ld.textContent); const node = json['@graph'].find(x=>x['@type']==='WebPage'); if(node){ node.dateModified = d.toISOString(); ld.textContent = JSON.stringify(json); } } }catch(e){}
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+      // Mobile nav toggle
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      if(toggle){ toggle.addEventListener('click', ()=>{ const open = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', open ? 'true' : 'false'); }); }
+      // Cookies
+      document.getElementById('cookie-accept').addEventListener('click', acceptCookies);
+      document.getElementById('cookie-decline').addEventListener('click', declineCookies);
+      document.getElementById('cookie-close').addEventListener('click', hideCookieBanner);
+      document.getElementById('cookie-settings').addEventListener('click', ()=> showCookieBanner(true));
+      showCookieBanner(false);
+      if(hasConsent()) injectGA();
+      // Downloads
+      bindDownloadEvents();
+      // Last modified
+      formatLastModified();
+    });
+  </script>
+</body>
+</html>

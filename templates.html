@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Build Responsive Sites with Mobirise — Templates & Blocks (Windows)</title>
+  <meta name="description" content="Explore Mobirise templates and block library for Windows. Create landing pages, portfolios, shops and blogs using responsive Bootstrap-based blocks. Quick tips for customization and SEO." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://mobirise-app.github.io/templates.html" />
+  <meta name="last-modified" content="" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mobirise-app.github.io/templates.html" />
+  <meta property="og:title" content="Build Responsive Sites with Mobirise — Templates & Blocks (Windows)" />
+  <meta property="og:description" content="Use Mobirise templates and drag-and-drop blocks to create responsive websites on Windows. Templates for landing pages, portfolios, shops and blogs." />
+  <meta property="og:image" content="/og-image.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Build Responsive Sites with Mobirise — Templates & Blocks (Windows)" />
+  <meta name="twitter:description" content="Responsive templates and block library for Mobirise on Windows. Quick customization tips and examples." />
+  <meta name="twitter:image" content="/og-image.png" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#ff6a00" />
+
+  <style>
+    :root{
+      --bg:#ffffff; --bg-subtle:#f6f7fb; --text:#1f1f1f; --muted:#555; --border:#e5e7ef;
+      --primary:#ff6a00; --primary-600:#e85e00; --focus:#0a84ff; --shadow:0 6px 18px rgba(0,0,0,.08);
+      --radius:14px; --radius-sm:10px; --container:clamp(960px,90vw,1200px);
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial;} 
+    a{color:var(--primary);text-decoration:underline;} a:hover{color:var(--primary-600);} img{max-width:100%;height:auto;display:block}
+    .container{width:min(var(--container),100%);margin-inline:auto;padding-inline:clamp(16px,2.5vw,28px);}    
+    header{position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--border);z-index:1000}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+    .logo{width:28px;height:28px;display:inline-grid;place-items:center;background:var(--primary);color:#fff;border-radius:8px;box-shadow:var(--shadow)}
+    .nav{display:flex;align-items:center;gap:18px}
+    .nav a{color:inherit;text-decoration:none;padding:8px 10px;border-radius:8px}
+    .nav a:focus,.btn:focus{outline:3px solid var(--focus);outline-offset:2px;border-radius:10px}
+
+    .hero{padding:clamp(36px,6vw,72px) 0;background:linear-gradient(180deg,#fff 0%,#fff 70%,var(--bg-subtle) 100%)}
+    h1{font-size:clamp(26px,3vw,40px);line-height:1.12;margin:10px 0}
+    .lead{color:#333;font-size:clamp(15px,1.2vw,17px);max-width:64ch}
+    .btn{display:inline-flex;align-items:center;gap:10px;border:none;background:var(--primary);color:#fff;padding:12px 16px;border-radius:12px;cursor:pointer;text-decoration:none;font-weight:700}
+    .btn.ghost{background:transparent;border:1px solid var(--border);color:var(--text)}
+
+    .templates-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+    .template{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow);}
+    .template h3{margin:6px 0}
+    .template p{margin:0;color:#444}
+    .tag{display:inline-block;background:var(--bg-subtle);border-radius:8px;padding:6px 8px;margin-top:8px;color:var(--muted);font-size:13px}
+
+    .blocks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+    .block{background:#fff;border:1px solid var(--border);border-radius:12px;padding:12px;text-align:center}
+
+    .tips{padding:24px 0;background:var(--bg-subtle);border-radius:12px;margin-top:18px}
+
+    .faq{padding:24px 0}
+    details{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:12px;box-shadow:var(--shadow)}
+    summary{cursor:pointer;font-weight:700}
+
+    footer{padding:28px 0;border-top:1px solid var(--border)}
+    .footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+    .subtle{color:var(--muted);font-size:14px}
+
+    .cookie{position:fixed;inset:auto clamp(12px,2vw,24px) clamp(12px,2vw,24px) clamp(12px,2vw,24px);background:#101010;color:#fff;border-radius:16px;box-shadow:var(--shadow);border:1px solid #222;z-index:2000;display:none;max-width:720px}
+    .cookie-inner{padding:16px;display:flex;gap:14px;align-items:flex-start}
+
+    .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+    @media (max-width:1100px){.templates-grid{grid-template-columns:repeat(2,1fr)} .blocks{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:680px){.templates-grid{grid-template-columns:1fr} .blocks{grid-template-columns:1fr} .nav{display:none} }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {"@type":"WebSite","@id":"https://mobirise-app.github.io/#website","url":"https://mobirise-app.github.io/","name":"Mobirise for Windows — Unofficial Download & Guides"},
+      {"@type":"WebPage","@id":"https://mobirise-app.github.io/templates.html#webpage","url":"https://mobirise-app.github.io/templates.html","name":"Build Responsive Sites with Mobirise — Templates & Blocks (Windows)","isPartOf":{"@id":"https://mobirise-app.github.io/#website"},"breadcrumb":{"@id":"https://mobirise-app.github.io/templates.html#breadcrumb"},"dateModified":""},
+      {"@type":"BreadcrumbList","@id":"https://mobirise-app.github.io/templates.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mobirise-app.github.io/"},{"@type":"ListItem","position":2,"name":"Templates","item":"https://mobirise-app.github.io/templates.html"}]},
+      {"@type":"FAQPage","@id":"https://mobirise-app.github.io/templates.html#faq","mainEntity":[
+        {"@type":"Question","name":"Can I edit template HTML?","acceptedAnswer":{"@type":"Answer","text":"Yes. Mobirise exports static HTML/CSS/JS which you can customize after export."}},
+        {"@type":"Question","name":"Are templates responsive?","acceptedAnswer":{"@type":"Answer","text":"Yes. Templates are Bootstrap-based and responsive by default for desktop, tablet and mobile."}},
+        {"@type":"Question","name":"Do I need paid themes?","acceptedAnswer":{"@type":"Answer","text":"The core templates are free. Paid themes and extensions offer extra blocks and features."}}
+      ]}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="sr-only">Skip to content</a>
+
+  <!-- SVG sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="icon-download" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a1 1 0 0 1 1 1v8.586l2.293-2.293a1 1 0 1 1 1.414 1.414l-4.007 4.007a1.25 1.25 0 0 1-1.4.244.99.99 0 0 1-.3-.244L6.99 11.707a1 1 0 1 1 1.414-1.414L10.7 12.586V4a1 1 0 0 1 1-1z"/><path d="M4 15a1 1 0 0 1 1 1v2h14v-2a1 1 0 1 1 2 0v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1z"/></symbol>
+    <symbol id="icon-windows" viewBox="0 0 24 24" fill="currentColor"><path d="M2 4.5 10.5 3v8.5H2V4.5zm0 15 8.5 1.5V12H2v7.5zM12.5 3 22 1.5V11h-9.5V3zm0 10H22v9.5L12.5 21V13z"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="currentColor"><path d="M9.3 16.3 4.7 11.7l1.4-1.4 3.2 3.2 8-8 1.4 1.4z"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 6.9L22 10l-5 3.8L18.2 22 12 18.2 5.8 22 7 13.8 2 10l7.4-1.1L12 2z"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="currentColor"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></symbol>
+  </svg>
+
+  <header>
+    <div class="container topbar" role="navigation" aria-label="Main">
+      <a class="brand" href="/">
+        <span class="logo" aria-hidden="true">M</span>
+        <strong>Mobirise for Windows</strong>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><svg width="20" height="20" aria-hidden="true"><use href="#icon-menu"></use></svg></button>
+      <nav class="nav" id="site-nav">
+        <a href="/download.html">Download</a>
+        <a href="/install.html">Install</a>
+        <a href="/publish-github-pages.html">Publish</a>
+        <a href="/templates.html" aria-current="page">Templates</a>
+        <a href="/seo-guide.html">SEO</a>
+        <a href="/comparison-windows.html">Comparison</a>
+        <a href="/troubleshooting.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <h1>Templates & Block Library — Build responsive sites fast</h1>
+        <p class="lead">Mobirise for Windows ships with a variety of themes and a block-based library. Compose pages with heroes, features, galleries, pricing, forms and more — without coding.</p>
+        <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" data-download data-file="MobiriseSetup.exe" href="https://download.mobirise.com/MobiriseSetup.exe">Download Mobirise</a>
+          <a class="btn ghost" href="/install.html">Install & Quick Start</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <h2 style="margin-top:20px">Featured templates</h2>
+      <div class="templates-grid" aria-label="Templates gallery">
+        <article class="template">
+          <h3>Startup Landing</h3>
+          <p>High-impact hero, feature sections, pricing and CTA blocks — perfect for product launches.</p>
+          <div class="tag">Landing • SaaS • Conversion</div>
+        </article>
+        <article class="template">
+          <h3>Creative Portfolio</h3>
+          <p>Grid gallery, case studies, and contact form to showcase work for photographers and designers.</p>
+          <div class="tag">Portfolio • Gallery • Personal</div>
+        </article>
+        <article class="template">
+          <h3>Small Business</h3>
+          <p>Service sections, testimonials, team and simple contact form — ready for local businesses.</p>
+          <div class="tag">Local • Services • Business</div>
+        </article>
+        <article class="template">
+          <h3>eCommerce Lite</h3>
+          <p>Product blocks and cart-friendly layouts — best for small catalogs and promotional pages.</p>
+          <div class="tag">Shop • Catalog • Promo</div>
+        </article>
+        <article class="template">
+          <h3>Blog & Magazine</h3>
+          <p>Article lists, author metadata and readable typography for content-driven sites.</p>
+          <div class="tag">Blog • Editorial • News</div>
+        </article>
+        <article class="template">
+          <h3>Event & Conference</h3>
+          <p>Agenda, speakers, sponsors and ticket CTA blocks — tailored for events.</p>
+          <div class="tag">Event • Conference • Meetup</div>
+        </article>
+      </div>
+
+      <h2 style="margin-top:28px">Common block types</h2>
+      <div class="blocks" aria-label="Blocks list">
+        <div class="block">Hero</div>
+        <div class="block">Features</div>
+        <div class="block">Gallery</div>
+        <div class="block">Testimonials</div>
+        <div class="block">Pricing</div>
+        <div class="block">Contact form</div>
+        <div class="block">Footer</div>
+        <div class="block">Blog list</div>
+      </div>
+
+      <section class="tips">
+        <h3>Customization tips</h3>
+        <ul style="margin:10px 0 0 18px;color:#333">
+          <li>Use clear page titles and meta descriptions for each page in the project settings.</li>
+          <li>Replace placeholder images with optimized WebP files and set descriptive alt text.</li>
+          <li>Keep CTAs above the fold and use consistent spacing across blocks.</li>
+          <li>Use the Code block to add small structured data or custom scripts if needed.</li>
+        </ul>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Templates FAQ</h2>
+        <details>
+          <summary>Can I mix blocks from different templates?</summary>
+          <div style="padding-top:8px" class="subtle">Yes. You can import blocks across themes and mix sections to create unique layouts.</div>
+        </details>
+        <details>
+          <summary>How do I replace images and icons?</summary>
+          <div style="padding-top:8px" class="subtle">Click the image block in the editor, choose Replace, and upload optimized images. Use vector SVGs for icons where possible.</div>
+        </details>
+        <details>
+          <summary>Will the exported HTML be editable?</summary>
+          <div style="padding-top:8px" class="subtle">Yes. Mobirise exports static HTML/CSS/JS which you can edit manually after export before publishing.</div>
+        </details>
+        <details>
+          <summary>Do templates affect SEO?</summary>
+          <div style="padding-top:8px" class="subtle">Templates provide structure; SEO depends on content, meta tags, performance and structured data. See our <a href="/seo-guide.html">SEO guide</a> for specifics.</div>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>Mobirise for Windows</strong>
+        <p class="subtle">Unofficial download and guides. Direct installer: <a data-download data-file="MobiriseSetup.exe" href="https://download.mobirise.com/MobiriseSetup.exe">MobiriseSetup.exe</a></p>
+        <p class="subtle">Last updated: <span id="last-updated">—</span></p>
+      </div>
+      <div>
+        <strong>Pages</strong>
+        <ul class="subtle" style="list-style:none;padding-left:0;line-height:1.9">
+          <li><a href="/">Home</a></li>
+          <li><a href="/download.html">Download</a></li>
+          <li><a href="/install.html">Install</a></li>
+          <li><a href="/publish-github-pages.html">Publish</a></li>
+          <li><a href="/templates.html" aria-current="page">Templates</a></li>
+          <li><a href="/seo-guide.html">SEO</a></li>
+          <li><a href="/comparison-windows.html">Comparison</a></li>
+          <li><a href="/troubleshooting.html">Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Legal</strong>
+        <p class="subtle">This is an independent resource and is not affiliated with Mobirise. All product names, logos, and brands are property of their respective owners.</p>
+        <p class="subtle"><button id="cookie-settings" class="btn ghost" style="padding:8px 12px">Cookie settings</button></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
+    <div class="cookie-inner">
+      <div>
+        <strong>We use cookies for analytics</strong>
+        <p class="subtle" style="color:#bbb;margin:6px 0 0">We use Google Analytics to understand site traffic. You can accept or decline. We won’t load analytics without your consent.</p>
+      </div>
+      <div class="cookie-actions">
+        <button class="btn" id="cookie-accept">Accept</button>
+        <button class="btn ghost" id="cookie-decline">Decline</button>
+        <button class="btn secondary" id="cookie-close" aria-label="Close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    const GA_ID = 'G-MLM39Z66FN';
+    const DOWNLOAD_URL = 'https://download.mobirise.com/MobiriseSetup.exe';
+    const FILE_LABEL = 'MobiriseSetup.exe';
+
+    function injectGA(){ if(document.getElementById('ga-script')) return; const s=document.createElement('script'); s.id='ga-script'; s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(GA_ID); document.head.appendChild(s); gtag('js', new Date()); gtag('config', GA_ID, {transport_type:'beacon', anonymize_ip:true}); }
+    function hasConsent(){ return localStorage.getItem('consent.analytics')==='granted'; }
+    function declined(){ return localStorage.getItem('consent.analytics')==='denied'; }
+    function showCookieBanner(force){ const b=document.getElementById('cookie-banner'); if(!hasConsent() && !declined() || force){ b.style.display='block'; } }
+    function hideCookieBanner(){ document.getElementById('cookie-banner').style.display='none'; }
+    function acceptCookies(){ localStorage.setItem('consent.analytics','granted'); hideCookieBanner(); injectGA(); }
+    function declineCookies(){ localStorage.setItem('consent.analytics','denied'); hideCookieBanner(); }
+
+    function trackFileDownload(url){ try{ gtag('event','file_download',{ event_category:'downloads', event_label: FILE_LABEL, file_url: url }); }catch(e){} }
+    function bindDownloadEvents(){ document.querySelectorAll('[data-download]').forEach(a=>{ a.addEventListener('click', function(){ trackFileDownload(this.href || DOWNLOAD_URL); }); }); }
+
+    function formatLastModified(){ const meta=document.querySelector('meta[name="last-modified"]'); const el=document.getElementById('last-updated'); const d=new Date(document.lastModified||Date.now()); const text=d.toLocaleString('en-US',{year:'numeric',month:'short',day:'2-digit',hour:'2-digit',minute:'2-digit'}); if(meta) meta.setAttribute('content', d.toISOString()); if(el) el.textContent=text; try{ const ld=document.querySelector('script[type="application/ld+json"]'); if(ld){ const json=JSON.parse(ld.textContent); const node=json['@graph'].find(x=>x['@type']==='WebPage'); if(node){ node.dateModified=d.toISOString(); ld.textContent=JSON.stringify(json); } } }catch(e){}
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+      const toggle=document.querySelector('.menu-toggle'); const nav=document.getElementById('site-nav'); if(toggle){ toggle.addEventListener('click', ()=>{ const open=nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', open? 'true':'false'); }); }
+      document.getElementById('cookie-accept').addEventListener('click', acceptCookies);
+      document.getElementById('cookie-decline').addEventListener('click', declineCookies);
+      document.getElementById('cookie-close').addEventListener('click', hideCookieBanner);
+      document.getElementById('cookie-settings').addEventListener('click', function(){ showCookieBanner(true); });
+      showCookieBanner(false);
+      if(hasConsent()) injectGA();
+      bindDownloadEvents();
+      formatLastModified();
+    });
+  </script>
+</body>
+</html>
